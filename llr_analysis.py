@@ -43,7 +43,11 @@ PERIODI = {
 
 CONFRONTI_PARTITI = [("M5S", "Lega"), ("M5S", "PD"), ("Lega", "PD")]
 
-
+CORPORA = {
+    "M5S": "corpora/movimento_5_stelle.csv",
+    "PD": "corpora/partito_democratico.csv",
+    "Lega":"corpora/lega.csv",
+}
 # ============================================================
 # 1. FUNZIONI
 # ============================================================
